@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.weather-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 500px;
+}
+
+.search-section {
+    margin-bottom: 20px;
+}
+
+#city-input {
+    padding: 8px;
+    width: 65%;
+}
+
+#search-btn {
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background-color: #4facfe;
+    color: white;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.forecast-card {
+    background: #f4f4f4;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+.loading {
+    margin-top: 10px;
+}
